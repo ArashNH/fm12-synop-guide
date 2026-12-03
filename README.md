@@ -4,7 +4,7 @@
 
 </div>
 
-# SYNOP Decoder (`SYNOP_Decoder`)
+# FM 12 SYNOP Guide (`fm12-synop-guide`)
 
 📄 **[Read the Live Interactive Manual on Google Docs](https://docs.google.com/document/d/1ghU9mzurHIcV3qpGyOvh_v8l3A0huoVObKOHspXxi3Y/edit?usp=drive_link)**
 
@@ -14,14 +14,7 @@ An interactive, Persian-language operational manual and reference guide for deco
 
 ## 📥 Available Formats
 
-You can read the guide directly via Google Docs (recommended for instant bookmark jumping) or download the static exports from this repository or the [Releases](../../releases) page:
-
-| Format | File | Best For |
-| :--- | :--- | :--- |
-| **Google Docs (Live)** | [Open Online](https://docs.google.com/document/d/1ghU9mzurHIcV3qpGyOvh_v8l3A0huoVObKOHspXxi3Y/edit?usp=drive_link) | Interactive bookmark jumping, latest updates, and linked reference tables |
-| **PDF** | `SYNOP_Decoder.pdf` | Offline field reference, printing, and preserving layout/hyperlinks |
-| **Microsoft Word** | `SYNOP_Decoder.docx` | Local editing, institutional adaptation, and offline annotation |
-| **EPUB** | `SYNOP_Decoder.epub` | E-readers and mobile reading |
+For the best interactive bookmark navigation and latest updates, read the live [Google Docs version](https://docs.google.com/document/d/1ghU9mzurHIcV3qpGyOvh_v8l3A0huoVObKOHspXxi3Y/edit?usp=drive_link). Offline exports—including **PDF**, **Microsoft Word (`.docx`)**, **OpenDocument Text (`.odt`)**, **EPUB**, and **Zipped HTML (`.zip`)**—are also available directly in this repository and under [Releases](../../releases).
 
 ---
 
